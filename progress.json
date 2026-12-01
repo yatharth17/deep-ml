@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-12-01T17:39:13.719Z",
+  "items": {
+    "intuition:every-user-every-movie": {
+      "kind": "intuition",
+      "id": "every-user-every-movie",
+      "title": "Every user, every movie",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/every-user-every-movie",
+      "path": "intuition/every-user-every-movie-every-user-every-movie",
+      "first_solved_at": "2026-12-01T17:39:08.819Z",
+      "last_pushed_at": "2026-12-01T17:39:08.819Z",
+      "language": "python",
+      "lines": 8
+    }
+  }
+}
